@@ -12,20 +12,20 @@ Link: https://byjayashree.github.io/odin-calculator/
 
 ## Features
 
--Basic operations (+, −, ×, ÷, %)
--Decimal input support
--Clear (C) and All Clear (AC) functionality
--Backspace (DEL) support
--Handles edge cases (divide by zero, -operator chaining)
--Responsive and styled UI with a dark theme
+- Basic operations (+, −, ×, ÷, %)
+- Decimal input support
+- Clear (C) and All Clear (AC) functionality
+- Backspace (DEL) support
+- Handles edge cases (divide by zero, -operator chaining)
+- Responsive and styled UI with a dark theme
 
 ## What I Learned
 
--Managing application state (firstNumber, operator, resetDisplay)
--Handling complex user interactions and event flow
--Building logic for sequential operations
--Improving UI/UX with styling and feedback effects
--Debugging and structuring code for scalability
+- Managing application state (firstNumber, operator, resetDisplay)
+- Handling complex user interactions and event flow
+- Building logic for sequential operations
+- Improving UI/UX with styling and feedback effects
+- Debugging and structuring code for scalability
 
 ## Personal Note
 
