@@ -1,45 +1,109 @@
-*{
+* { 
     box-sizing: border-box;
 }
-body{
+
+body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center
+    align-items: center;
+
+    color: aliceblue;
+    background: #0f172a;
+    font-family: 'Orbitron', sans-serif;
+    font-size:larger;
 }
 
-.calcBox{
+.calcBox {
     width: 100%;
     max-width: 500px;
+    padding: 10px 10px 20px 10px;
+
+    border-radius: 10px;
+    background: #1e293b;
+    box-shadow: 0 10px 30px rgba(8, 8, 8, 0.9);
 }
 
-#monitor{
+#monitor {
     width: 100%;
     height:100px;
-    border: solid;
     margin-bottom: 10px;
-    padding: 10px;
+    padding: 20px;
+
     text-align: right;
     white-space: nowrap;
     overflow:auto;
-    font-family: Digital-7, LCD2, Orbitron;
-    font-size:30px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 40px;
+
+    border: solid;
+    border-radius: 10px;
+    border-color: rgb(29, 161, 191);
+    box-shadow: inset 0 0 0 10px #000;
+
+    background: #071034;
+    color: aqua;
+    letter-spacing: 2px;
 }
 
-.container{
-    border: solid;
+.container {
     width: 100%;
     padding: 10px;
+    margin: 0;
+
     display:flex;
     align-items: flex-start;
     flex-direction: row;
     flex-wrap: wrap;
-    margin: 0;
+
+    border-color: rgb(25, 146, 157);
+    border-radius: 10px;
 }
 
-button{
+button {
     flex: 0 0 calc(25% - 10px);
     padding:15px 20px;
-    border-radius: 5px;
+    border-radius: 10px;
     margin:5px;  
+
+    border: solid;
+    border-color: #000;
+    box-shadow: 3px 3px #020202;
+
+    background-color:  #334155;
+    color: rgb(250, 250, 250);
+
+    font-weight: 800;
+    font-family: 'Orbitron', sans-serif;
+}
+
+button:hover {
+    background-color: #475569;
+    transform: scale(1.02);
+   
+}
+
+.allClear, .clear, .delete {
+    background-color: #be2a2a;
+}
+
+.allClear:hover, .clear:hover, .delete:hover {
+    background-color: #f87171;
+}
+
+.operator {
+    background-color: #047bb3;
+}
+
+.operator:hover {
+    background: #38bdf8;
+}
+
+.answer {
+    background-color: #0b8136;;   
+}
+
+.answer:hover {
+    background-color: #15a048;
 }
